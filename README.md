@@ -2,6 +2,10 @@
 
 This repository builds the original Freefall project for Windows without redesigning it. The upstream source is included as a Git submodule at `upstream-freefall`, preserving its UI, prompts, agent logic, safety rules, and shared code. Any Windows-specific fixes will be kept small and reviewable.
 
+## Windows 11 guide
+
+See [docs/WINDOWS-11.md](docs/WINDOWS-11.md) for the Windows 11 x64 prerequisites, setup, build, verification, safety notes, and current limitations.
+
 ## Get the source
 
 ```powershell
